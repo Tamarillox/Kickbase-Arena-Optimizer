@@ -1,0 +1,212 @@
+{
+  "active_calibration": {
+    "home_advantage_bonus": 0.084,
+    "away_penalty": 0.054,
+    "goal_scale_factor": 0.8784,
+    "season_weight_slope": 0.075,
+    "season_weight_max": 0.7264,
+    "form_weight": 0.042,
+    "table_rank_weight": 0.008,
+    "table_ppg_weight": 0.08,
+    "def_vuln_real_share": 0.692,
+    "draw_threshold": 0.21,
+    "team_adjustments": {
+      "1. FC Köln": {
+        "attack_adj": -0.12,
+        "concede_adj": -0.115,
+        "matches": 7,
+        "reason": "Köln: Offensive unter xG (-0.12), Defensive stabiler (-0.12 Gegentor-xG)"
+      },
+      "Borussia Mönchengladbach": {
+        "attack_adj": 0.188,
+        "concede_adj": -0.017,
+        "matches": 8,
+        "reason": "Gladbach: Offensive übertrifft xG (+0.19)"
+      },
+      "1. FC Union Berlin": {
+        "attack_adj": -0.014,
+        "concede_adj": 0.172,
+        "matches": 8,
+        "reason": "Union Berlin: Defensive anfälliger (+0.17 Gegentor-xG)"
+      },
+      "Borussia Dortmund": {
+        "attack_adj": -0.174,
+        "concede_adj": 0.016,
+        "matches": 8,
+        "reason": "Dortmund: Offensive unter xG (-0.17)"
+      },
+      "SV Werder Bremen": {
+        "attack_adj": 0.096,
+        "concede_adj": 0.119,
+        "matches": 8,
+        "reason": "Bremen: Offensive übertrifft xG (+0.10), Defensive anfälliger (+0.12 Gegentor-xG)"
+      },
+      "FC Augsburg": {
+        "attack_adj": 0.233,
+        "concede_adj": -0.213,
+        "matches": 6,
+        "reason": "Augsburg: Offensive übertrifft xG (+0.23), Defensive stabiler (-0.21 Gegentor-xG)"
+      },
+      "FC Bayern München": {
+        "attack_adj": -0.277,
+        "concede_adj": 0.024,
+        "matches": 7,
+        "reason": "Bayern: Offensive unter xG (-0.28)"
+      },
+      "SC Freiburg": {
+        "attack_adj": -0.108,
+        "concede_adj": 0.03,
+        "matches": 8,
+        "reason": "Freiburg: Offensive unter xG (-0.11)"
+      },
+      "FC Schalke 04": {
+        "attack_adj": -0.097,
+        "concede_adj": -0.093,
+        "matches": 7,
+        "reason": "Schalke: Offensive unter xG (-0.10), Defensive stabiler (-0.09 Gegentor-xG)"
+      },
+      "SC Paderborn 07": {
+        "attack_adj": -0.046,
+        "concede_adj": 0.001,
+        "matches": 7,
+        "reason": "Paderborn: Offensive unter xG (-0.05)"
+      },
+      "VfB Stuttgart": {
+        "attack_adj": -0.097,
+        "concede_adj": 0.003,
+        "matches": 6,
+        "reason": "Stuttgart: Offensive unter xG (-0.10)"
+      },
+      "TSG 1899 Hoffenheim": {
+        "attack_adj": -0.129,
+        "concede_adj": -0.015,
+        "matches": 8,
+        "reason": "Hoffenheim: Offensive unter xG (-0.13)"
+      },
+      "Hamburger SV": {
+        "attack_adj": 0.095,
+        "concede_adj": 0.004,
+        "matches": 8,
+        "reason": "HSV: Offensive übertrifft xG (+0.10)"
+      },
+      "Bayer 04 Leverkusen": {
+        "attack_adj": 0.126,
+        "concede_adj": -0.006,
+        "matches": 6,
+        "reason": "Leverkusen: Offensive übertrifft xG (+0.13)"
+      },
+      "Eintracht Frankfurt": {
+        "attack_adj": 0.104,
+        "concede_adj": -0.096,
+        "matches": 7,
+        "reason": "Frankfurt: Offensive übertrifft xG (+0.10), Defensive stabiler (-0.10 Gegentor-xG)"
+      },
+      "1. FSV Mainz 05": {
+        "attack_adj": 0.153,
+        "concede_adj": 0.112,
+        "matches": 7,
+        "reason": "Mainz: Offensive übertrifft xG (+0.15), Defensive anfälliger (+0.11 Gegentor-xG)"
+      },
+      "RB Leipzig": {
+        "attack_adj": 0.238,
+        "concede_adj": 0.158,
+        "matches": 5,
+        "reason": "Leipzig: Offensive übertrifft xG (+0.24), Defensive anfälliger (+0.16 Gegentor-xG)"
+      }
+    }
+  },
+  "saved_predictions": {
+    "13. Spieltag": {
+      "saved_at": "2026-12-10T20:59:54.564494+00:00",
+      "matches": [
+        {
+          "home": "Hamburger SV",
+          "away": "FC Schalke 04",
+          "tip": "1:0",
+          "uncalibrated_tip": "2:0",
+          "lambda_home": 1.26,
+          "lambda_away": 0.67
+        },
+        {
+          "home": "SC Paderborn 07",
+          "away": "SV Elversberg",
+          "tip": "2:1",
+          "uncalibrated_tip": "2:1",
+          "lambda_home": 1.46,
+          "lambda_away": 1.14
+        },
+        {
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "tip": "1:2",
+          "uncalibrated_tip": "1:3",
+          "lambda_home": 1.51,
+          "lambda_away": 2.26
+        },
+        {
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "tip": "3:0",
+          "uncalibrated_tip": "3:0",
+          "lambda_home": 2.48,
+          "lambda_away": 0.75
+        },
+        {
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "tip": "2:2",
+          "uncalibrated_tip": "3:1",
+          "lambda_home": 1.83,
+          "lambda_away": 1.89
+        },
+        {
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "tip": "1:3",
+          "uncalibrated_tip": "1:3",
+          "lambda_home": 1.26,
+          "lambda_away": 2.43
+        },
+        {
+          "home": "1. FSV Mainz 05",
+          "away": "SC Freiburg",
+          "tip": "1:2",
+          "uncalibrated_tip": "1:2",
+          "lambda_home": 1.52,
+          "lambda_away": 1.79
+        },
+        {
+          "home": "TSG 1899 Hoffenheim",
+          "away": "FC Bayern München",
+          "tip": "1:2",
+          "uncalibrated_tip": "1:3",
+          "lambda_home": 0.92,
+          "lambda_away": 1.75
+        },
+        {
+          "home": "SV Werder Bremen",
+          "away": "Bayer 04 Leverkusen",
+          "tip": "2:3",
+          "uncalibrated_tip": "2:2",
+          "lambda_home": 2.08,
+          "lambda_away": 2.43
+        }
+      ]
+    }
+  },
+  "learning_history": [
+    {
+      "timestamp": "2026-12-10T20:59:54.551492+00:00",
+      "upcoming_matchday": "13. Spieltag",
+      "window": "5-12",
+      "matches_evaluated": 63,
+      "outliers_excluded": 9,
+      "calibration_improved": true,
+      "baseline_avg_kt_pts": 1.095,
+      "calibrated_avg_kt_pts": 1.206,
+      "baseline_mae": 0.985,
+      "calibrated_mae": 0.894
+    }
+  ],
+  "last_updated": "2026-12-10T20:59:54.551492+00:00"
+}
